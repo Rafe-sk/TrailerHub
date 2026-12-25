@@ -2,6 +2,10 @@
 
 TrailerHub is a movie discovery app with a responsive **Cinematic Midnight** interface. Browse weekly trends, top-rated titles, upcoming releases, and genres. Movie pages bring together artwork, cast, directors, related titles, and available YouTube trailers.
 
+## Live Demo
+
+[Explore TrailerHub](https://trailerhub-app.vercel.app/)
+
 ## Screenshots
 
 These Chromium screenshots were taken from the production build running locally with live TMDB responses. Titles, rankings, and artwork may change as TMDB updates its catalog.
