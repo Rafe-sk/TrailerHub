@@ -1,0 +1,22 @@
+node_modules/
+dist/
+coverage/
+.nyc_output/
+.cache/
+.vite/
+.vite-temp/
+.eslintcache
+test-results/
+playwright-report/
+blob-report/
+.env
+.env.*
+!.env.example
+*.log
+*.local
+.DS_Store
+.vscode/
+.idea/
+
+# Keep the release audit local.
+/RELEASE_REPORT.md
